@@ -1,15 +1,18 @@
 # PulseWave
 
-Aplicación web interactiva de visualización de ondas musicales en tiempo real con apariencia estilo Spotify, desarrollada con HTML, CSS, JavaScript y Web Audio API (sin dependencias externas).
+Aplicación web interactiva de **música online** y **visualización de ondas musicales en tiempo real** con apariencia estilo Spotify. Creada con HTML, CSS, JavaScript y Web Audio API (sin dependencias externas).
 
-## Demo en línea
+## App en vivo
 - https://sampedranogt-glitch.github.io/pulsewave/
 
-## Características
-- **Diseño estilo Spotify** adaptable a computadora y móvil.
-- **3 fuentes de audio en tiempo real**:
-  - 6 pistas sintetizadas integradas (Web Audio API).
-  - Carga de archivos locales (`MP3`, `WAV`, `OGG`, `M4A`, `FLAC`) mediante selector o arrastrar y soltar.
-  - Micrófono en vivo y stream de audio por URL compatible con CORS.
-- **5 modos de visualización a 60 FPS**: *Ondas*, *Barras*, *Radial*, *Osciloscopio* y *Nebulosa*.
-- **Paletas dinámicas**, control de sensibilidad, modo pantalla completa y atajos de teclado (`Espacio`, `←`/`→`, `M`, `F`, `1`–`5`).
+## Novedades v2
+- **Música online real**:
+  - **Canciones completas gratis** vía **Audius API** (tendencias, géneros y buscador en vivo con portadas reales y análisis de frecuencia CORS).
+  - **Radios online 24/7** vía **Radio Browser API** (incluye estaciones verificadas precargadas y filtro por género y país, incluyendo *Guatemala*).
+  - Mantiene las 6 pistas sintetizadas integradas, carga de archivos locales (`MP3`, `WAV`, `OGG`, `M4A`, `FLAC`), micrófono en vivo y stream por URL manual.
+- **7 modos de visualización a 60 FPS**: *Ondas*, *Barras*, *Espejo*, *Radial*, *Osciloscopio*, *Nebulosa* y *Partículas*.
+- **Ajustes avanzados de ondas**:
+  - Sensibilidad, suavizado FFT, resolución FFT (`256`–`4096`), densidad/barras, grosor de línea, brillo (*glow*) y velocidad.
+  - Interruptores: simetría/espejo, reflejo inferior, picos flotantes, pulso con graves, rastro suave (*trail*) y relleno de onda.
+  - 6 paletas + **colores personalizados** y **5 presets de 1 clic** (*Spotify Chill*, *Bass Drop*, *Estudio Pro*, *Neón Nocturno*, *Minimalista*).
+- **Ecualizador de audio real de 5 bandas** (`60 Hz`, `230 Hz`, `910 Hz`, `3.6 kHz`, `14 kHz`) con presets (*Plano*, *Bass Boost*, *Electrónica*, *Vocal*, *Rock*, *Lo-Fi*) conectado antes del analizador de ondas.
